@@ -1,0 +1,1 @@
+{"name":"api","private":true,"scripts":{"dev":"tsx watch src/server.ts","build":"tsc","start":"node dist/server.js","test":"vitest run"},"dependencies":{"express":"^5","cors":"^2","zod":"^3","@prisma/client":"^6"},"devDependencies":{"typescript":"~5.7","tsx":"^4","vitest":"^3","@types/express":"^5","@types/cors":"^2","@types/node":"^22"}}
